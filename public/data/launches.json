@@ -1,19 +1,9 @@
 {
- "fetchedAt": "2026-11-29T12:59:18.760Z",
+ "fetchedAt": "2026-11-29T22:31:39.915Z",
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "netMs": 1795967243000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "lat": 28.56194122,
-   "lon": -80.57735736
-  },
-  {
    "name": "Falcon 9 Block 5 | USSF-380",
-   "netMs": 1796005560000,
+   "netMs": 1796012525000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -150,6 +140,16 @@
    "site": "Vandenberg SFB, CA, USA",
    "lat": 34.632,
    "lon": -120.611
+  },
+  {
+   "name": "Vega-C | IRIDE 1",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "Avio S.p.A",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "lat": 5.236,
+   "lon": -52.775
   }
  ]
 }
