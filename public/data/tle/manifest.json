@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-11-28T16:39:46.534Z",
+  "fetchedAt": "2026-11-29T01:03:06.137Z",
   "groups": {
     "active": {
-      "lines": 47451,
-      "objects": 15817
+      "lines": 47445,
+      "objects": 15815
     },
     "stations": {
       "lines": 39,
       "objects": 13
     },
     "starlink": {
-      "lines": 31740,
-      "objects": 10580
+      "lines": 31734,
+      "objects": 10578
     },
     "oneweb": {
       "lines": 1953,

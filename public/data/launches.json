@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28T16:40:04.135Z",
+ "fetchedAt": "2026-11-29T01:03:25.939Z",
  "launches": [
   {
    "name": "Long March 6C | Unknown Payload",
@@ -13,7 +13,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | USSF-380",
-   "netMs": 1795927143000,
+   "netMs": 1795940795000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -23,7 +23,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "netMs": 1795967220000,
+   "netMs": 1795967243000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 40",
