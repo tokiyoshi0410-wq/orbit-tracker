@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-11-29T22:31:39.915Z",
+ "fetchedAt": "2026-11-30T06:41:58.269Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-380",
-   "netMs": 1796012525000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Kinetica 1 | Unknown Payload",
    "netMs": 1796089500000,
@@ -150,6 +140,16 @@
    "site": "Guiana Space Centre, French Guiana",
    "lat": 5.236,
    "lon": -52.775
+  },
+  {
+   "name": "Electron | BlackSky Gen-3 6",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "lat": -39.260881,
+   "lon": 177.865826
   }
  ]
 }
