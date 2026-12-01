@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-11-30T20:53:40.267Z",
+ "fetchedAt": "2026-12-01T14:45:56.089Z",
  "launches": [
-  {
-   "name": "Kinetica 1 | Unknown Payload",
-   "netMs": 1796089500000,
-   "status": "Go",
-   "provider": "CAS Space",
-   "pad": "South China Sea (launch location 4)",
-   "site": "Haiyang Oriental Spaceport",
-   "lat": 21.133333,
-   "lon": 112.683333
-  },
   {
    "name": "Kuaizhou 11 | Unknown Payload",
    "netMs": 1796212500000,
@@ -23,7 +13,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | NROL-132",
-   "netMs": 1796243400000,
+   "netMs": 1796328960000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -143,6 +133,16 @@
   },
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
    "netMs": 1798675200000,
    "status": "TBD",
    "provider": "SpaceX",
