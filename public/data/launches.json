@@ -1,26 +1,6 @@
 {
- "fetchedAt": "2026-12-01T14:45:56.089Z",
+ "fetchedAt": "2026-12-02T13:39:20.824Z",
  "launches": [
-  {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "netMs": 1796212500000,
-   "status": "Go",
-   "provider": "ExPace",
-   "pad": "Launch Area 95A",
-   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "lat": 40.969117,
-   "lon": 100.343333
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "netMs": 1796328960000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Falcon 9 Block 5 | CHORUS",
    "netMs": 1796388900000,
@@ -30,6 +10,16 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "lat": 28.56194122,
    "lon": -80.57735736
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "netMs": 1796414520000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -143,6 +133,16 @@
   },
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
    "netMs": 1798675200000,
    "status": "TBD",
    "provider": "SpaceX",
