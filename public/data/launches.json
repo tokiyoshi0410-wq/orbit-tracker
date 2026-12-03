@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-02T13:39:20.824Z",
+ "fetchedAt": "2026-12-03T17:54:32.494Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | CHORUS",
@@ -40,6 +40,26 @@
    "site": "Wenchang Space Launch Site, People's Republic of China",
    "lat": 19.59755,
    "lon": 110.936481
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "netMs": 1796911260000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "netMs": 1797121200000,
+   "status": "TBC",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
@@ -123,26 +143,6 @@
   },
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
    "netMs": 1798675200000,
    "status": "TBD",
    "provider": "SpaceX",

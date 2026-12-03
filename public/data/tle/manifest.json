@@ -1,4 +1,49 @@
 {
-  "fetchedAt": "2026-12-02T13:36:59.200Z",
-  "groups": {}
+  "fetchedAt": "2026-12-03T17:54:09.888Z",
+  "groups": {
+    "active": {
+      "lines": 47403,
+      "objects": 15801
+    },
+    "stations": {
+      "lines": 36,
+      "objects": 12
+    },
+    "starlink": {
+      "lines": 31716,
+      "objects": 10572
+    },
+    "oneweb": {
+      "lines": 1953,
+      "objects": 651
+    },
+    "gps-ops": {
+      "lines": 96,
+      "objects": 32
+    },
+    "weather": {
+      "lines": 222,
+      "objects": 74
+    },
+    "science": {
+      "lines": 132,
+      "objects": 44
+    },
+    "cosmos-1408-debris": {
+      "lines": 6,
+      "objects": 2
+    },
+    "fengyun-1c-debris": {
+      "lines": 5976,
+      "objects": 1992
+    },
+    "cosmos-2251-debris": {
+      "lines": 1749,
+      "objects": 583
+    },
+    "iridium-33-debris": {
+      "lines": 324,
+      "objects": 108
+    }
+  }
 }
