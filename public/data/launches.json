@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-05T16:51:51.419Z",
+ "fetchedAt": "2026-12-06T01:31:06.271Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "netMs": 1796500080000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
    "netMs": 1796658600000,
@@ -150,6 +140,16 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lat": -39.260881,
    "lon": 177.865826
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   }
  ]
 }
