@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T22:39:34.335Z",
+  "fetchedAt": "2026-12-07T06:42:08.579Z",
   "groups": {
     "active": {
       "lines": 47394,
@@ -38,8 +38,8 @@
       "objects": 1991
     },
     "cosmos-2251-debris": {
-      "lines": 1749,
-      "objects": 583
+      "lines": 1746,
+      "objects": 582
     },
     "iridium-33-debris": {
       "lines": 324,
