@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-10T02:32:50.568Z",
+ "fetchedAt": "2026-12-10T19:21:49.097Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "netMs": 1796911200000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Long March 4B | Unknown Payload",
    "netMs": 1796958600000,
@@ -20,6 +10,16 @@
    "site": "Taiyuan Satellite Launch Center, People's Republic of China",
    "lat": 38.863128,
    "lon": 111.589567
+  },
+  {
+   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "netMs": 1796968800000,
+   "status": "Go",
+   "provider": "Russian Space Forces",
+   "pad": "35/1",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "lat": 62.927319,
+   "lon": 40.574897
   },
   {
    "name": "Electron | BlackSky Gen-3 6",
@@ -32,8 +32,18 @@
    "lon": 177.865826
   },
   {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "netMs": 1796997600000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
    "name": "Falcon 9 Block 5 | USSF-321",
-   "netMs": 1797121200000,
+   "netMs": 1797207060000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -62,6 +72,16 @@
    "lon": -75.488235
   },
   {
+   "name": "Kinetica 1 | Unknown Payload",
+   "netMs": 1797304500000,
+   "status": "Go",
+   "provider": "CAS Space",
+   "pad": "Yellow Sea (launch location 6)",
+   "site": "Haiyang Oriental Spaceport",
+   "lat": 35.15,
+   "lon": 120.766667
+  },
+  {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
    "netMs": 1797388500000,
    "status": "TBC",
@@ -70,16 +90,6 @@
    "site": "Vandenberg SFB, CA, USA",
    "lat": 34.632,
    "lon": -120.611
-  },
-  {
-   "name": "Smart Dragon 3 | Unknown Payload",
-   "netMs": 1797472800000,
-   "status": "TBC",
-   "provider": "China Rocket Co. Ltd.",
-   "pad": "Rizhao offshore launch location",
-   "site": "Haiyang Oriental Spaceport",
-   "lat": 35.391667,
-   "lon": 119.598667
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
@@ -92,16 +102,6 @@
    "lon": -52.786838
   },
   {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1797628440000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "netMs": 1797670380000,
    "status": "Go",
@@ -110,6 +110,16 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "lat": 28.56194122,
    "lon": -80.57735736
+  },
+  {
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "netMs": 1797698100000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   },
   {
    "name": "Long March 8A | SatNet LEO Group TBD?",
@@ -123,8 +133,8 @@
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "netMs": 1797885000000,
-   "status": "Go",
+   "netMs": 1797897600000,
+   "status": "TBD",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
    "site": "Vandenberg SFB, CA, USA",
@@ -140,16 +150,6 @@
    "site": "Guiana Space Centre, French Guiana",
    "lat": 5.236,
    "lon": -52.775
-  },
-  {
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "lat": 28.56194122,
-   "lon": -80.57735736
   }
  ]
 }

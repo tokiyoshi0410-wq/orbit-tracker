@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T02:31:53.517Z",
+  "fetchedAt": "2026-12-10T19:17:43.943Z",
   "groups": {
     "active": {
       "lines": 47331,
@@ -34,8 +34,8 @@
       "objects": 2
     },
     "fengyun-1c-debris": {
-      "lines": 5967,
-      "objects": 1989
+      "lines": 5970,
+      "objects": 1990
     },
     "cosmos-2251-debris": {
       "lines": 1746,
