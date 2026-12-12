@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-12T05:18:47.800Z",
+  "fetchedAt": "2026-12-12T23:44:28.055Z",
   "groups": {
     "active": {
-      "lines": 47319,
-      "objects": 15773
+      "lines": 47313,
+      "objects": 15771
     },
     "stations": {
-      "lines": 36,
-      "objects": 12
+      "lines": 33,
+      "objects": 11
     },
     "starlink": {
       "lines": 31653,

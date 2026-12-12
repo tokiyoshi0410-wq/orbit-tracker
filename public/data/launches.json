@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T05:18:59.440Z",
+ "fetchedAt": "2026-12-12T23:44:41.909Z",
  "launches": [
   {
    "name": "Electron | BlackSky Gen-3 6",
@@ -52,9 +52,9 @@
    "lon": 120.766667
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "name": "Falcon 9 Block 5 | USSF-491",
    "netMs": 1797474060000,
-   "status": "TBC",
+   "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
    "site": "Vandenberg SFB, CA, USA",
