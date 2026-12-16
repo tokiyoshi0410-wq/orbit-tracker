@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-16T03:30:31.191Z",
+ "fetchedAt": "2026-12-16T15:08:01.112Z",
  "launches": [
-  {
-   "name": "Kinetica 1 | Unknown Payload",
-   "netMs": 1797390900000,
-   "status": "Go",
-   "provider": "CAS Space",
-   "pad": "Yellow Sea (launch location 6)",
-   "site": "Haiyang Oriental Spaceport",
-   "lat": 35.15,
-   "lon": 120.766667
-  },
   {
    "name": "HASTE | Blizzard",
    "netMs": 1797442200000,
@@ -143,6 +133,16 @@
   },
   {
    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
+   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
    "netMs": 1798675200000,
    "status": "TBD",
    "provider": "SpaceX",
