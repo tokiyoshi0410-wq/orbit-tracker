@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T14:54:42.263Z",
+ "fetchedAt": "2026-12-17T20:20:38.674Z",
  "launches": [
   {
    "name": "Ariane 62 | Metop-SG B1",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Long March 8A | SatNet LEO Group TBD?",
-   "netMs": 1797807600000,
-   "status": "TBC",
+   "netMs": 1797813600000,
+   "status": "Go",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Commercial LC-1",
    "site": "Wenchang Space Launch Site, People's Republic of China",
@@ -70,6 +70,16 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lat": -39.260881,
    "lon": 177.865826
+  },
+  {
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "netMs": 1797878100000,
+   "status": "Go",
+   "provider": "ExPace",
+   "pad": "Launch Area 95A",
+   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "lat": 40.969117,
+   "lon": 100.343333
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -92,6 +102,36 @@
    "lon": -52.775
   },
   {
+   "name": "Long March 2C | Unknown Payload",
+   "netMs": 1798122300000,
+   "status": "Go",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "site": "Xichang Satellite Launch Center, People's Republic of China",
+   "lat": 28.247059,
+   "lon": 102.029008
+  },
+  {
+   "name": "Long March 4B | Unknown Payload",
+   "netMs": 1798279200000,
+   "status": "TBC",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "lat": 40.960482,
+   "lon": 100.298059
+  },
+  {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "netMs": 1798488000000,
+   "status": "TBC",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Commercial LC-2",
+   "site": "Wenchang Space Launch Site, People's Republic of China",
+   "lat": 19.59755,
+   "lon": 110.936481
+  },
+  {
    "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
    "netMs": 1798675200000,
    "status": "TBD",
@@ -110,46 +150,6 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lat": -39.260881,
    "lon": 177.865826
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
   }
  ]
 }
