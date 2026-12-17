@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-16T22:55:24.256Z",
+ "fetchedAt": "2026-12-17T04:56:12.539Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-491",
-   "netMs": 1797481016000,
+   "netMs": 1797488356000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
