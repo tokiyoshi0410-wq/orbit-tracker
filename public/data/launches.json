@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-17T20:20:38.674Z",
+ "fetchedAt": "2026-12-18T04:18:03.688Z",
  "launches": [
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "netMs": 1797554160000,
-   "status": "Go",
-   "provider": "Arianespace",
-   "pad": "Ariane Launch Area 4",
-   "site": "Guiana Space Centre, French Guiana",
-   "lat": 5.256319,
-   "lon": -52.786838
-  },
   {
    "name": "Long March 6A | Unknown Payload",
    "netMs": 1797613800000,
@@ -20,6 +10,16 @@
    "site": "Taiyuan Satellite Launch Center, People's Republic of China",
    "lat": 38.8583,
    "lon": 111.5802
+  },
+  {
+   "name": "Ariane 62 | Metop-SG B1",
+   "netMs": 1797640625000,
+   "status": "TBC",
+   "provider": "Arianespace",
+   "pad": "Ariane Launch Area 4",
+   "site": "Guiana Space Centre, French Guiana",
+   "lat": 5.256319,
+   "lon": -52.786838
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -33,7 +33,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1797698100000,
+   "netMs": 1797799500000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -62,16 +62,6 @@
    "lon": 110.930753
   },
   {
-   "name": "Electron | LOXSAT 1",
-   "netMs": 1797817500000,
-   "status": "TBC",
-   "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
-   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "lat": -39.260881,
-   "lon": 177.865826
-  },
-  {
    "name": "Kuaizhou 11 | Unknown Payload",
    "netMs": 1797878100000,
    "status": "Go",
@@ -80,6 +70,16 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lat": 40.969117,
    "lon": 100.343333
+  },
+  {
+   "name": "Electron | LOXSAT 1",
+   "netMs": 1797903900000,
+   "status": "Go",
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "lat": -39.260881,
+   "lon": 177.865826
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -122,6 +122,16 @@
    "lon": 100.298059
   },
   {
+   "name": "Smart Dragon 3 | Unknown Payload",
+   "netMs": 1798329600000,
+   "status": "TBC",
+   "provider": "China Rocket Co. Ltd.",
+   "pad": "Rizhao offshore launch location",
+   "site": "Haiyang Oriental Spaceport",
+   "lat": 35.391667,
+   "lon": 119.598667
+  },
+  {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "netMs": 1798488000000,
    "status": "TBC",
@@ -140,16 +150,6 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "lat": 28.56194122,
    "lon": -80.57735736
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
-   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "lat": -39.260881,
-   "lon": 177.865826
   }
  ]
 }
