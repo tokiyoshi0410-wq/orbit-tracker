@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-19T04:15:24.917Z",
+ "fetchedAt": "2026-12-19T13:55:46.781Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "netMs": 1797670380000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "lat": 28.56194122,
-   "lon": -80.57735736
-  },
   {
    "name": "Ariane 62 | Metop-SG B1",
    "netMs": 1797726960000,
@@ -93,8 +83,8 @@
   },
   {
    "name": "Long March 4B | Unknown Payload",
-   "netMs": 1798279200000,
-   "status": "TBC",
+   "netMs": 1798285200000,
+   "status": "Go",
    "provider": "China Aerospace Science and Technology Corporation",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -150,6 +140,16 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lat": -39.260881,
    "lon": 177.865826
+  },
+  {
+   "name": "Long March 12A | Flight 2",
+   "netMs": 1798675200000,
+   "status": "TBD",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Long March 12 series Pad",
+   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "lat": 40.891596,
+   "lon": 100.217289
   }
  ]
 }
