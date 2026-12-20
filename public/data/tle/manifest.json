@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-20T16:56:44.489Z",
+  "fetchedAt": "2026-12-20T23:08:16.879Z",
   "groups": {
     "active": {
-      "lines": 47250,
-      "objects": 15750
+      "lines": 47235,
+      "objects": 15745
     },
     "stations": {
       "lines": 33,
       "objects": 11
     },
     "starlink": {
-      "lines": 31605,
-      "objects": 10535
+      "lines": 31596,
+      "objects": 10532
     },
     "oneweb": {
       "lines": 1953,
@@ -22,8 +22,8 @@
       "objects": 32
     },
     "weather": {
-      "lines": 222,
-      "objects": 74
+      "lines": 219,
+      "objects": 73
     },
     "science": {
       "lines": 132,
@@ -38,8 +38,8 @@
       "objects": 1995
     },
     "cosmos-2251-debris": {
-      "lines": 1737,
-      "objects": 579
+      "lines": 1734,
+      "objects": 578
     },
     "iridium-33-debris": {
       "lines": 324,
