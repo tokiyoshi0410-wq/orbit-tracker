@@ -1,19 +1,9 @@
 {
- "fetchedAt": "2026-12-19T22:49:37.068Z",
+ "fetchedAt": "2026-12-20T03:56:49.473Z",
  "launches": [
   {
-   "name": "Ariane 62 | Metop-SG B1",
-   "netMs": 1797726960000,
-   "status": "Go",
-   "provider": "Arianespace",
-   "pad": "Ariane Launch Area 4",
-   "site": "Guiana Space Centre, French Guiana",
-   "lat": 5.256319,
-   "lon": -52.786838
-  },
-  {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1797799500000,
+   "netMs": 1797800369000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -50,6 +40,16 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lat": 40.969117,
    "lon": 100.343333
+  },
+  {
+   "name": "Ariane 62 | Metop-SG B1",
+   "netMs": 1797899760000,
+   "status": "Go",
+   "provider": "Arianespace",
+   "pad": "Ariane Launch Area 4",
+   "site": "Guiana Space Centre, French Guiana",
+   "lat": 5.256319,
+   "lon": -52.786838
   },
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
