@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-20T23:08:42.489Z",
+ "fetchedAt": "2026-12-21T04:24:38.715Z",
  "launches": [
-  {
-   "name": "Long March 8A | SatNet LEO Group TBD?",
-   "netMs": 1797813600000,
-   "status": "Go",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Commercial LC-1",
-   "site": "Wenchang Space Launch Site, People's Republic of China",
-   "lat": 19.597275,
-   "lon": 110.930753
-  },
   {
    "name": "Kuaizhou 11 | Unknown Payload",
    "netMs": 1797878100000,
@@ -43,7 +33,7 @@
   },
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "netMs": 1797903900000,
+   "netMs": 1797990300000,
    "status": "Go",
    "provider": "Rocket Lab",
    "pad": "Unknown Pad",
@@ -150,6 +140,16 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lat": 40.891596,
    "lon": 100.217289
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "netMs": 1798966200000,
+   "status": "TBC",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   }
  ]
 }
