@@ -1,29 +1,9 @@
 {
- "fetchedAt": "2026-12-21T17:38:55.243Z",
+ "fetchedAt": "2026-12-22T01:58:59.254Z",
  "launches": [
   {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "netMs": 1797878100000,
-   "status": "Go",
-   "provider": "ExPace",
-   "pad": "Launch Area 95A",
-   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "lat": 40.969117,
-   "lon": 100.343333
-  },
-  {
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "netMs": 1797886895000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Orbital Launch Pad 2",
-   "site": "SpaceX Starbase, TX, USA",
-   "lat": 25.99677,
-   "lon": -97.15799
-  },
-  {
    "name": "Ariane 62 | Metop-SG B1",
-   "netMs": 1797899760000,
+   "netMs": 1797986160000,
    "status": "Go",
    "provider": "Arianespace",
    "pad": "Ariane Launch Area 4",
@@ -40,16 +20,6 @@
    "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "lat": -39.260881,
    "lon": 177.865826
-  },
-  {
-   "name": "Vega-C | IRIDE 1",
-   "netMs": 1798019065000,
-   "status": "Go",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "lat": 5.236,
-   "lon": -52.775
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -70,6 +40,16 @@
    "site": "Xichang Satellite Launch Center, People's Republic of China",
    "lat": 28.247059,
    "lon": 102.029008
+  },
+  {
+   "name": "Vega-C | IRIDE 1",
+   "netMs": 1798278265000,
+   "status": "TBC",
+   "provider": "Avio S.p.A",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "lat": 5.236,
+   "lon": -52.775
   },
   {
    "name": "Long March 4B | Unknown Payload",
@@ -150,6 +130,26 @@
    "site": "Vandenberg SFB, CA, USA",
    "lat": 34.632,
    "lon": -120.611
+  },
+  {
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "netMs": 1799622000000,
+   "status": "Go",
+   "provider": "Mitsubishi Heavy Industries",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "site": "Tanegashima Space Center, Japan",
+   "lat": 30.400938,
+   "lon": 130.97564
+  },
+  {
+   "name": "Atlas V N22 | Starliner-1",
+   "netMs": 1800387300000,
+   "status": "TBC",
+   "provider": "United Launch Alliance",
+   "pad": "Space Launch Complex 41",
+   "site": "Cape Canaveral SFS, FL, USA",
+   "lat": 28.58341025,
+   "lon": -80.58303644
   }
  ]
 }
