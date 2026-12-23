@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-23T11:13:19.292Z",
+ "fetchedAt": "2026-12-23T18:45:24.163Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1798056120000,
+   "netMs": 1798066165000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -62,14 +62,14 @@
    "lon": -120.611
   },
   {
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "netMs": 1798488000000,
-   "status": "TBC",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Commercial LC-2",
-   "site": "Wenchang Space Launch Site, People's Republic of China",
-   "lat": 19.59755,
-   "lon": 110.936481
+   "name": "Vega-C | IRIDE 1",
+   "netMs": 1798451065000,
+   "status": "Go",
+   "provider": "Avio S.p.A",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "site": "Guiana Space Centre, French Guiana",
+   "lat": 5.236,
+   "lon": -52.775
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -82,24 +82,14 @@
    "lon": -120.611
   },
   {
-   "name": "Vega-C | IRIDE 1",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
    "netMs": 1798675200000,
    "status": "TBD",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "lat": 5.236,
-   "lon": -52.775
-  },
-  {
-   "name": "Long March 12A | Flight 2",
-   "netMs": 1798675200000,
-   "status": "TBD",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "pad": "Long March 12 series Pad",
-   "site": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "lat": 40.891596,
-   "lon": 100.217289
+   "provider": "Russian Space Forces",
+   "pad": "Unknown Pad",
+   "site": "Plesetsk Cosmodrome, Russian Federation",
+   "lat": 62.925556,
+   "lon": 40.577778
   },
   {
    "name": "Falcon 9 Block 5 | NROL-195",
@@ -120,6 +110,16 @@
    "site": "Tanegashima Space Center, Japan",
    "lat": 30.400938,
    "lon": 130.97564
+  },
+  {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "netMs": 1800108000000,
+   "status": "TBC",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "pad": "Commercial LC-2",
+   "site": "Wenchang Space Launch Site, People's Republic of China",
+   "lat": 19.59755,
+   "lon": 110.936481
   },
   {
    "name": "Atlas V N22 | Starliner-1",
