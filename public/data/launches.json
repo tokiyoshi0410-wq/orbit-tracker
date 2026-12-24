@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T15:28:27.682Z",
+ "fetchedAt": "2026-12-24T21:04:24.424Z",
  "launches": [
   {
    "name": "Long March 4B | Unknown Payload",
@@ -10,16 +10,6 @@
    "site": "Jiuquan Satellite Launch Center, People's Republic of China",
    "lat": 40.960482,
    "lon": 100.298059
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "netMs": 1798289100000,
-   "status": "Go",
-   "provider": "Rocket Lab",
-   "pad": "Unknown Pad",
-   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "lat": -39.260881,
-   "lon": 177.865826
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -42,14 +32,14 @@
    "lon": 121.198361
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "netMs": 1798422480000,
+   "name": "Electron | BlackSky Gen-3 7",
+   "netMs": 1798373700000,
    "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
+   "provider": "Rocket Lab",
+   "pad": "Unknown Pad",
+   "site": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "lat": -39.260881,
+   "lon": 177.865826
   },
   {
    "name": "Vega-C | IRIDE 1",
@@ -62,8 +52,8 @@
    "lon": -52.775
   },
   {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "netMs": 1798654860000,
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "netMs": 1798593600000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -82,9 +72,9 @@
    "lon": 40.577778
   },
   {
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "netMs": 1798966200000,
-   "status": "TBC",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "netMs": 1798911480000,
+   "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
    "site": "Vandenberg SFB, CA, USA",
@@ -150,6 +140,16 @@
    "site": "Guiana Space Centre, French Guiana",
    "lat": 5.256319,
    "lon": -52.786838
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "netMs": 1801353600000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 40",
+   "site": "Cape Canaveral SFS, FL, USA",
+   "lat": 28.56194122,
+   "lon": -80.57735736
   }
  ]
 }
