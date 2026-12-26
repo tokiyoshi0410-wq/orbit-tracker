@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-26T14:43:24.883Z",
+ "fetchedAt": "2026-12-26T19:57:20.300Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1798315665000,
+   "netMs": 1798319667000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -142,14 +142,14 @@
    "lon": -80.57735736
   },
   {
-   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
+   "name": "Falcon 9 Block 5 | NROL-195",
    "netMs": 1801353600000,
    "status": "TBD",
    "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "lat": 28.56194122,
-   "lon": -80.57735736
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   }
  ]
 }
