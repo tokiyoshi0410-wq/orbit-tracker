@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-26T19:57:20.300Z",
+ "fetchedAt": "2026-12-26T23:29:23.874Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "netMs": 1798319667000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
    "netMs": 1798332600000,
@@ -150,6 +140,16 @@
    "site": "Vandenberg SFB, CA, USA",
    "lat": 34.632,
    "lon": -120.611
+  },
+  {
+   "name": "SSLV | AayulSAT-1A & others",
+   "netMs": 1801353600000,
+   "status": "TBD",
+   "provider": "Indian Space Research Organization",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "site": "Satish Dhawan Space Centre, India",
+   "lat": 13.733,
+   "lon": 80.235
   }
  ]
 }
