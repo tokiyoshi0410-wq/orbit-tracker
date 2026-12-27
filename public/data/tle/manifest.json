@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-27T15:07:16.619Z",
+  "fetchedAt": "2026-12-27T20:25:40.781Z",
   "groups": {
     "active": {
-      "lines": 47196,
-      "objects": 15732
+      "lines": 47193,
+      "objects": 15731
     },
     "stations": {
       "lines": 33,
