@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-28T05:06:28.218Z",
+ "fetchedAt": "2026-12-28T18:40:33.019Z",
  "launches": [
-  {
-   "name": "Vega-C | IRIDE 1",
-   "netMs": 1798451065000,
-   "status": "Go",
-   "provider": "Avio S.p.A",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "site": "Guiana Space Centre, French Guiana",
-   "lat": 5.236,
-   "lon": -52.775
-  },
   {
    "name": "Falcon 9 Block 5 | USSF-494",
    "netMs": 1798593600000,
@@ -150,6 +140,16 @@
    "site": "Wallops Flight Facility, Virginia, USA",
    "lat": 37.9386111,
    "lon": -75.4594162
+  },
+  {
+   "name": "Epsilon S | Demo Flight",
+   "netMs": 1801452600000,
+   "status": "Go",
+   "provider": "Japan Aerospace Exploration Agency",
+   "pad": "Mu Center",
+   "site": "Uchinoura Space Center, Japan",
+   "lat": 31.2509794,
+   "lon": 131.0821319
   }
  ]
 }
