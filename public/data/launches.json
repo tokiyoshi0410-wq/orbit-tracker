@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-29T12:03:00.814Z",
+ "fetchedAt": "2026-12-29T22:01:35.232Z",
  "launches": [
   {
    "name": "Falcon 9 Block 5 | USSF-494",
-   "netMs": 1798593600000,
+   "netMs": 1798594091000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -32,6 +32,16 @@
    "lon": 130.97564
   },
   {
+   "name": "Falcon 9 Block 5 | NROL-159",
+   "netMs": 1799778000000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "netMs": 1800108000000,
    "status": "TBC",
@@ -44,7 +54,7 @@
   {
    "name": "Atlas V N22 | Starliner-1",
    "netMs": 1800387300000,
-   "status": "TBC",
+   "status": "Go",
    "provider": "United Launch Alliance",
    "pad": "Space Launch Complex 41",
    "site": "Cape Canaveral SFS, FL, USA",
@@ -140,16 +150,6 @@
    "site": "Wallops Flight Facility, Virginia, USA",
    "lat": 37.9386111,
    "lon": -75.4594162
-  },
-  {
-   "name": "Epsilon S | Demo Flight",
-   "netMs": 1801452600000,
-   "status": "Go",
-   "provider": "Japan Aerospace Exploration Agency",
-   "pad": "Mu Center",
-   "site": "Uchinoura Space Center, Japan",
-   "lat": 31.2509794,
-   "lon": 131.0821319
   }
  ]
 }
