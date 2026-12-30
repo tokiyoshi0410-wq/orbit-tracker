@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-30T05:19:02.753Z",
+  "fetchedAt": "2026-12-30T16:05:35.017Z",
   "groups": {
     "active": {
-      "lines": 47172,
-      "objects": 15724
+      "lines": 47157,
+      "objects": 15719
     },
     "stations": {
       "lines": 33,
       "objects": 11
     },
     "starlink": {
-      "lines": 31551,
-      "objects": 10517
+      "lines": 31542,
+      "objects": 10514
     },
     "oneweb": {
       "lines": 1953,
@@ -38,8 +38,8 @@
       "objects": 1995
     },
     "cosmos-2251-debris": {
-      "lines": 1743,
-      "objects": 581
+      "lines": 1740,
+      "objects": 580
     },
     "iridium-33-debris": {
       "lines": 327,

@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-30T05:19:16.227Z",
+ "fetchedAt": "2026-12-30T16:05:47.162Z",
  "launches": [
   {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "netMs": 1798911480000,
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "netMs": 1799021460000,
    "status": "Go",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
@@ -12,9 +12,19 @@
    "lon": -120.611
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "netMs": 1799021460000,
-   "status": "Go",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "netMs": 1799365740000,
+   "status": "TBC",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 40",
+   "site": "Cape Canaveral SFS, FL, USA",
+   "lat": 28.56194122,
+   "lon": -80.57735736
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+   "netMs": 1799549100000,
+   "status": "TBC",
    "provider": "SpaceX",
    "pad": "Space Launch Complex 4E",
    "site": "Vandenberg SFB, CA, USA",
@@ -92,16 +102,6 @@
    "lon": -52.786838
   },
   {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "netMs": 1801353600000,
-   "status": "TBD",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 40",
-   "site": "Cape Canaveral SFS, FL, USA",
-   "lat": 28.56194122,
-   "lon": -80.57735736
-  },
-  {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
    "netMs": 1801353600000,
    "status": "TBD",
@@ -113,6 +113,16 @@
   },
   {
    "name": "Falcon 9 Block 5 | NROL-195",
+   "netMs": 1801353600000,
+   "status": "TBD",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
+  },
+  {
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "netMs": 1801353600000,
    "status": "TBD",
    "provider": "SpaceX",
@@ -140,16 +150,6 @@
    "site": "Kennedy Space Center, FL, USA",
    "lat": 28.60822681,
    "lon": -80.60428186
-  },
-  {
-   "name": "Astra Rocket 4 | Maiden Flight",
-   "netMs": 1801353600000,
-   "status": "TBD",
-   "provider": "Astra Space",
-   "pad": "Unknown Pad",
-   "site": "Wallops Flight Facility, Virginia, USA",
-   "lat": 37.9386111,
-   "lon": -75.4594162
   }
  ]
 }
