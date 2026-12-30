@@ -1,16 +1,6 @@
 {
- "fetchedAt": "2026-12-30T16:05:47.162Z",
+ "fetchedAt": "2026-12-30T21:53:13.566Z",
  "launches": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "netMs": 1799021460000,
-   "status": "Go",
-   "provider": "SpaceX",
-   "pad": "Space Launch Complex 4E",
-   "site": "Vandenberg SFB, CA, USA",
-   "lat": 34.632,
-   "lon": -120.611
-  },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "netMs": 1799365740000,
@@ -20,6 +10,16 @@
    "site": "Cape Canaveral SFS, FL, USA",
    "lat": 28.56194122,
    "lon": -80.57735736
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "netMs": 1799449320000,
+   "status": "Go",
+   "provider": "SpaceX",
+   "pad": "Space Launch Complex 4E",
+   "site": "Vandenberg SFB, CA, USA",
+   "lat": 34.632,
+   "lon": -120.611
   },
   {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
