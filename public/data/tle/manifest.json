@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-31T05:21:47.518Z",
+  "fetchedAt": "2026-12-31T16:01:08.523Z",
   "groups": {
     "active": {
-      "lines": 47142,
-      "objects": 15714
+      "lines": 47121,
+      "objects": 15707
     },
     "stations": {
       "lines": 33,
       "objects": 11
     },
     "starlink": {
-      "lines": 31533,
-      "objects": 10511
+      "lines": 31512,
+      "objects": 10504
     },
     "oneweb": {
       "lines": 1953,
@@ -34,8 +34,8 @@
       "objects": 2
     },
     "fengyun-1c-debris": {
-      "lines": 5988,
-      "objects": 1996
+      "lines": 5985,
+      "objects": 1995
     },
     "cosmos-2251-debris": {
       "lines": 1743,
